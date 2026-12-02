@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  body {
+    @apply bg-paper text-ink font-serif transition-colors duration-300 dark:bg-night dark:text-neutral-200;
+  }
+}
+
+/* Anaglyph hover: red / cyan split on bold type */
+@layer components {
+  .anaglyph {
+    transition: text-shadow 0.25s ease;
+  }
+  .anaglyph:hover,
+  a:hover .anaglyph {
+    text-shadow:
+      -0.06em 0 0 rgba(0, 225, 255, 0.75),
+      0.06em 0 0 rgba(255, 31, 75, 0.75);
+  }
+}

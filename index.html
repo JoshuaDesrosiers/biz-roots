@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="BizRoots helps future entrepreneurs find funding and networks." />
+    <title>BizRoots</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      // Apply saved / system theme before paint to avoid flash
+      try {
+        const t = localStorage.getItem('theme')
+        if (t === 'dark' || (!t && matchMedia('(prefers-color-scheme: dark)').matches))
+          document.documentElement.classList.add('dark')
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <!-- Blotter.js (not on npm) — vendored from github.com/bradley/Blotter -->
+    <script src="/vendor/blotter/blotter.min.js"></script>
+    <script src="/vendor/blotter/channelSplitMaterial.js"></script>
+    <script src="/vendor/blotter/liquidDistortMaterial.js"></script>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
